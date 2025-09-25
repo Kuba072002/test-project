@@ -7,6 +7,7 @@ public class TestArray <T>{
 
     public TestArray(List<T> list){
         array=list;
+        System.out.println("TestArray initialized!");
     }
 
     public void add(T item){
